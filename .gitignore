@@ -43,5 +43,13 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+*_BurstDebugInformation_DoNotShip/
+
+# Vendored third-party SDKs - re-import via the Unity Package Manager
+# rather than committing them (Meta's SDK license restricts redistribution)
+Assets/Oculus/
+Assets/Oculus.meta
+Assets/UnityXRContent/
+Assets/UnityXRContent.meta
 
 .DS_Store
